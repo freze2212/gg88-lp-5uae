@@ -1662,16 +1662,6 @@
     "messenger_url": "https://gg8832.com/?id=948938087",
     "telegram_url": "https://gg8832.com/?id=948938087"
   },
-  "gg88b1.com": {
-    "main_url": "https://gg8838.com/home/register?id=679086484",
-    "messenger_url": "https://gg8838.com/home/register?id=679086484",
-    "telegram_url": "https://gg8838.com/home/register?id=679086484"
-  },
-  "www.gg88b1.com": {
-    "main_url": "https://gg8838.com/home/register?id=679086484",
-    "messenger_url": "https://gg8838.com/home/register?id=679086484",
-    "telegram_url": "https://gg8838.com/home/register?id=679086484"
-  },
   "gg88csn.com": {
     "main_url": "https://www.gg8845.com/home/register?id=434364827",
     "messenger_url": "https://www.gg8845.com/home/register?id=434364827",
@@ -1889,5 +1879,15 @@
     "main_url": "https://www.gg8858.com/home/register?id=105261182",
     "messenger_url": "https://www.gg8858.com/home/register?id=105261182",
     "telegram_url": "https://www.gg8858.com/home/register?id=105261182"
+  },
+  "gg88b1.com": {
+    "main_url": "https://www.gg8843.com/?id=817423802",
+    "messenger_url": "https://www.gg8843.com/?id=817423802",
+    "telegram_url": "https://www.gg8843.com/?id=817423802"
+  },
+  "www.gg88b1.com": {
+    "main_url": "https://www.gg8843.com/?id=817423802",
+    "messenger_url": "https://www.gg8843.com/?id=817423802",
+    "telegram_url": "https://www.gg8843.com/?id=817423802"
   }
 }
