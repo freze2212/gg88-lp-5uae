@@ -1770,16 +1770,6 @@
     "messenger_url": "https://www.gg8859.com/?id=552031199",
     "telegram_url": "https://www.gg8859.com/?id=552031199"
   },
-  "ggkjc.org": {
-    "main_url": "https://www.gg8832.com/home/register?id=628870473",
-    "messenger_url": "https://www.gg8832.com/home/register?id=628870473",
-    "telegram_url": "https://www.gg8832.com/home/register?id=628870473"
-  },
-  "www.ggkjc.org": {
-    "main_url": "https://www.gg8832.com/home/register?id=628870473",
-    "messenger_url": "https://www.gg8832.com/home/register?id=628870473",
-    "telegram_url": "https://www.gg8832.com/home/register?id=628870473"
-  },
   "kjcgg.com": {
     "main_url": "https://www.gg8832.com/home/register?id=628870473",
     "messenger_url": "https://www.gg8832.com/home/register?id=628870473",
@@ -1859,5 +1849,15 @@
     "main_url": "https://www.gg8843.com/?id=817423802",
     "messenger_url": "https://www.gg8843.com/?id=817423802",
     "telegram_url": "https://www.gg8843.com/?id=817423802"
+  },
+  "ggkjc.org": {
+    "main_url": "https://www.gg8844.com/home/register?id=258455634",
+    "messenger_url": "https://www.gg8844.com/home/register?id=258455634",
+    "telegram_url": "https://www.gg8844.com/home/register?id=258455634"
+  },
+  "www.ggkjc.org": {
+    "main_url": "https://www.gg8844.com/home/register?id=258455634",
+    "messenger_url": "https://www.gg8844.com/home/register?id=258455634",
+    "telegram_url": "https://www.gg8844.com/home/register?id=258455634"
   }
 }
